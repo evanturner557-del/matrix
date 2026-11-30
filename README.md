@@ -1,3 +1,7 @@
+<p align="center"><img src="white-dragon.svg" width="96" alt="White Dragon"></p>
+
+> **White Dragon edition** of [Rezmason/matrix](https://github.com/Rezmason/matrix). Original LICENSE and credits retained.
+
 [![Matrix screenshot](/screenshot.png?raw=true "Matrix's default appearance.")](https://rezmason.github.io/matrix)
 
 # [matrix](https://rezmason.github.io/matrix) (web-based green code rain, made with love)
